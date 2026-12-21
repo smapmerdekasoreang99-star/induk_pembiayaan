@@ -1,0 +1,4 @@
+# Struk gaji tidak boleh ke GitHub (repo publik)
+/dokumen/*.docx
+/dokumen/*.pdf
+node_modules/
